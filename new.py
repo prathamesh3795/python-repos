@@ -11,3 +11,6 @@ print(df)
 print(df.isnull().sum())
 
 print (df.duplicated())
+
+df=df.drop_duplicates()
+print(df)
