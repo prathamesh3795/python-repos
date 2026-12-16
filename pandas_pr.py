@@ -24,4 +24,4 @@ df["Result"] = df["Average"].apply(
 
 # Display DataFrame
 
-display(df)
+print(df)
