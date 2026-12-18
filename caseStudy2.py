@@ -26,3 +26,13 @@ print("3. Missing values in 'not_distracted':", missing_not_distracted)
 print("Filled missing values with mean:", mean_not_distracted, "\n")
 
 
+
+# 4.Select rows w ne speeding rate is greater than median. (5 M) 
+
+median_speeding = crashes["speeding"].median()
+
+high_speeding = crashes[crashes["speeding"] > median_speeding]
+
+print("4. Rows where speeding > median (first 5 rows):")
+print(high_speeding.head(), "\n")
+
