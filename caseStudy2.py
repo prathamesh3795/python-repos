@@ -36,3 +36,16 @@ high_speeding = crashes[crashes["speeding"] > median_speeding]
 print("4. Rows where speeding > median (first 5 rows):")
 print(high_speeding.head(), "\n")
 
+#5. Plot a scatter plot of alcohol vs speeding. (8 M) 
+
+print("5. Scatter plot of Alcohol vs Speeding displayed.\n")
+
+plt.figure(figsize=(8, 6))
+
+plt.scatter(crashes["alcohol"], crashes["speeding"]) 
+plt.xlabel("Alcohol-related Crashes (%)") 
+plt.ylabel("Speeding Rate (%)") 
+plt.title("Scatter Plot: Alcohol vs Speeding") 
+plt.grid(True)
+
+plt.show()
